@@ -382,7 +382,9 @@ jobs:
         lint-markdown,
         security-scan-semgrep,
         security-scan-jactionlint,
+        security-scan-kalascan,
         security-scan-gh-actions-lockfile,
+        security-scan-gh-actions-lockfile-review,
         dependency-review,
         secrets-scan-trufflehog,
       ]
@@ -428,7 +430,9 @@ jobs:
         lint-markdown,
         security-scan-semgrep,
         security-scan-jactionlint,
+        security-scan-kalascan,
         security-scan-gh-actions-lockfile,
+        security-scan-gh-actions-lockfile-review,
         secrets-scan-trufflehog,
       ]
     runs-on: ubuntu-26.04
