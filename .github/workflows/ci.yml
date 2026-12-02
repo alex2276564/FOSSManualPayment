@@ -270,6 +270,7 @@ jobs:
           untrusted: "false"
           target: .
           fail_on_risk: "20"
+          base_ref: ${{ github.event_name == 'pull_request' && 'origin/main' || github.event.before }}
 
   security-scan-gh-actions-lockfile:
     name: 🔐 Security Scan GitHub Actions Lockfile
